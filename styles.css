@@ -1,0 +1,21 @@
+h3 {
+    font-style: oblique;
+    color: rgb(2, 42, 42);
+}
+
+a {
+    text-decoration: none;
+    color: rgb(8, 8, 126);
+}
+
+img,
+h1 {
+    margin-left: 50px;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid rgb(0, 0, 0);
+    margin-left: 0px;
+    margin-right: 1000px;
+}
