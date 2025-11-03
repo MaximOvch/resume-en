@@ -1,6 +1,23 @@
-h3 {
-    font-style: oblique;
-    color: rgb(2, 42, 42);
+body {
+    background-image: url("images/background-image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    max-width: 900px;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid rgb(122, 116, 116);
+    margin-left: 0px;
+    margin-bottom: 0;
+}
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin-left: 20px;
+    text-indent: 2em;
+    line-height: 1.5;
 }
 
 a {
@@ -8,14 +25,100 @@ a {
     color: rgb(8, 8, 126);
 }
 
-img,
-h1 {
-    margin-left: 50px;
+img {
+    border-radius: 50%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 250px;
+    height: 250px;
 }
 
-hr {
-    border: none;
-    border-top: 2px solid rgb(0, 0, 0);
-    margin-left: 0px;
-    margin-right: 1000px;
+h1 {
+    text-align: center;
+}
+
+h2 {
+    margin-left: 75px;
+    color: rgb(126, 8, 8);
+    text-align: center;
+}
+
+h3 {
+    font-style: oblique;
+    color: rgb(2, 42, 42);
+    margin-left: 20px;
+}
+
+.navigation {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    overflow: auto;
+}
+
+nav>ul>li {
+    float: left;
+    margin-right: 40px;
+    margin-left: 35px;
+}
+
+nav>ul>li>a:hover {
+    color: rgb(255, 0, 0);
+}
+
+.skills ul {
+    list-style-position: inside;
+    column-count: 2;
+    column-gap: 2px;
+}
+
+.skills ul li {
+    line-height: 1.5;
+}
+
+.knowledge-base ul {
+    list-style: none;
+}
+
+.knowledge-base ul li h4 {
+    margin-top: 15 wpx;
+    margin-bottom: 5px;
+}
+
+.knowledge-base ul li ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.container {
+    display: flex;
+    /* Располагает дочерние элементы в одну строку */
+    justify-content: space-between;
+    /* Распределяет пространство между элементами */
+    align-items: center;
+    /* Выравнивает элементы по центру по вертикали */
+}
+
+.text-block {
+    flex: 1;
+    /* Занимает доступное пространство */
+}
+
+.video-block {
+    flex: 1;
+    /* Занимает доступное пространство */
+}
+
+.contacts {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    overflow: auto;
+}
+
+.contacts>li {
+    margin-left: 20px;
+    margin-bottom: 15px;
 }
